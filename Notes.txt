@@ -1,0 +1,5 @@
+G00 X00 Y00 - move as fast as it can
+G01 X00 Y00 F200 - move straight line at constant 200 units per min
+G20 - use imperal for units
+G21 - use metric for units
+  
